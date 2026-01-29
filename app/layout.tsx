@@ -25,7 +25,6 @@ export const metadata: Metadata = {
     description: 'Premium instant chai tea premix inspired by royal Indian households.',
     type: 'website',
   },
-    generator: 'v0.app'
 }
 
 export const viewport: Viewport = {
